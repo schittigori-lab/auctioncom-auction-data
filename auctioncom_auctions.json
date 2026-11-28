@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T03:09:32Z",
+  "last_updated": "2026-11-28T20:48:34Z",
   "auctions": [
     {
       "id": "auctioncom-2237465",
@@ -483,7 +483,7 @@
       "auction_date": "2026-12-02",
       "auction_time": "9:00 AM",
       "auction_location": "Montgomery County Courthouse, Rockville, MD",
-      "opening_bid": "$197,638",
+      "opening_bid": "$194,618",
       "bid_deposit": "",
       "beds": "2",
       "baths": "1",
