@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T21:25:10Z",
+  "last_updated": "2026-12-05T02:48:31Z",
   "auctions": [
     {
       "id": "auctioncom-2227985",
@@ -17,23 +17,6 @@
       "source": "AUCTIONCOM",
       "status": "active",
       "detail_url": "https://www.auction.com/details/13807-weber-way-hagerstown-md-2227985"
-    },
-    {
-      "id": "auctioncom-2235095",
-      "property_address": "5409 Upper Mill Terrace South, Frederick, MD 21703",
-      "auction_date": "2026-12-04",
-      "auction_time": "12:15 PM",
-      "auction_location": "Frederick County Courthouse, Frederick, MD",
-      "opening_bid": "$412,136",
-      "bid_deposit": "",
-      "beds": "3",
-      "baths": "3",
-      "sqft": "1860",
-      "county": "Frederick",
-      "state": "MD",
-      "source": "AUCTIONCOM",
-      "status": "active",
-      "detail_url": "https://www.auction.com/details/5409-upper-mill-ter-s-frederick-md-2235095"
     },
     {
       "id": "auctioncom-2218874",
@@ -393,23 +376,6 @@
       "detail_url": "https://www.auction.com/details/145-king-st-hagerstown-md-2205108"
     },
     {
-      "id": "auctioncom-2217172",
-      "property_address": "3533 Littlestown Pike, Westminster, MD 21158",
-      "auction_date": "2026-12-09",
-      "auction_time": "9:40 AM",
-      "auction_location": "Carroll County Courthouse, Westminster, MD",
-      "opening_bid": "",
-      "bid_deposit": "",
-      "beds": "3",
-      "baths": "2",
-      "sqft": "1742",
-      "county": "Carroll",
-      "state": "MD",
-      "source": "AUCTIONCOM",
-      "status": "active",
-      "detail_url": "https://www.auction.com/details/3533-littlestown-pike-westminster-md-2217172"
-    },
-    {
       "id": "auctioncom-2265099",
       "property_address": "17619 Old Gettysburg Rd, Emmitsburg, MD 21727",
       "auction_date": "2026-12-09",
@@ -425,6 +391,23 @@
       "source": "AUCTIONCOM",
       "status": "active",
       "detail_url": "https://www.auction.com/details/17619-old-gettysburg-rd-emmitsburg-md-2265099"
+    },
+    {
+      "id": "auctioncom-2217172",
+      "property_address": "3533 Littlestown Pike, Westminster, MD 21158",
+      "auction_date": "2026-12-09",
+      "auction_time": "9:40 AM",
+      "auction_location": "Carroll County Courthouse, Westminster, MD",
+      "opening_bid": "",
+      "bid_deposit": "",
+      "beds": "3",
+      "baths": "2",
+      "sqft": "1742",
+      "county": "Carroll",
+      "state": "MD",
+      "source": "AUCTIONCOM",
+      "status": "active",
+      "detail_url": "https://www.auction.com/details/3533-littlestown-pike-westminster-md-2217172"
     },
     {
       "id": "auctioncom-2220153",
@@ -1598,6 +1581,23 @@
       "source": "AUCTIONCOM",
       "status": "active",
       "detail_url": "https://www.auction.com/details/2921-birchtree-ln-silver-spring-md-2258492"
+    },
+    {
+      "id": "auctioncom-2235095",
+      "property_address": "5409 Upper Mill Terrace South, Frederick, MD 21703",
+      "auction_date": "2026-12-04",
+      "auction_time": "12:15 PM",
+      "auction_location": "Frederick County Courthouse, Frederick, MD",
+      "opening_bid": "$412,136",
+      "bid_deposit": "",
+      "beds": "3",
+      "baths": "3",
+      "sqft": "1860",
+      "county": "Frederick",
+      "state": "MD",
+      "source": "AUCTIONCOM",
+      "status": "active",
+      "detail_url": "https://www.auction.com/details/5409-upper-mill-ter-s-frederick-md-2235095"
     }
   ]
 }
