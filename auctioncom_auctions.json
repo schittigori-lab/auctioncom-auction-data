@@ -1,23 +1,6 @@
 {
-  "last_updated": "2026-12-05T02:48:31Z",
+  "last_updated": "2026-12-06T02:09:38Z",
   "auctions": [
-    {
-      "id": "auctioncom-2227985",
-      "property_address": "13807 Weber Way, Hagerstown, MD 21742",
-      "auction_date": "2026-12-04",
-      "auction_time": "2:02 PM",
-      "auction_location": "Washington County Courthouse, Hagerstown, MD",
-      "opening_bid": "$364,298",
-      "bid_deposit": "",
-      "beds": "3",
-      "baths": "2",
-      "sqft": "2078",
-      "county": "Washington",
-      "state": "MD",
-      "source": "AUCTIONCOM",
-      "status": "active",
-      "detail_url": "https://www.auction.com/details/13807-weber-way-hagerstown-md-2227985"
-    },
     {
       "id": "auctioncom-2218874",
       "property_address": "14426 Seneca Road, Germantown, MD 20874",
@@ -1581,23 +1564,6 @@
       "source": "AUCTIONCOM",
       "status": "active",
       "detail_url": "https://www.auction.com/details/2921-birchtree-ln-silver-spring-md-2258492"
-    },
-    {
-      "id": "auctioncom-2235095",
-      "property_address": "5409 Upper Mill Terrace South, Frederick, MD 21703",
-      "auction_date": "2026-12-04",
-      "auction_time": "12:15 PM",
-      "auction_location": "Frederick County Courthouse, Frederick, MD",
-      "opening_bid": "$412,136",
-      "bid_deposit": "",
-      "beds": "3",
-      "baths": "3",
-      "sqft": "1860",
-      "county": "Frederick",
-      "state": "MD",
-      "source": "AUCTIONCOM",
-      "status": "active",
-      "detail_url": "https://www.auction.com/details/5409-upper-mill-ter-s-frederick-md-2235095"
     }
   ]
 }
