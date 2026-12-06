@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T02:09:38Z",
+  "last_updated": "2026-12-06T21:09:28Z",
   "auctions": [
     {
       "id": "auctioncom-2218874",
@@ -359,23 +359,6 @@
       "detail_url": "https://www.auction.com/details/145-king-st-hagerstown-md-2205108"
     },
     {
-      "id": "auctioncom-2265099",
-      "property_address": "17619 Old Gettysburg Rd, Emmitsburg, MD 21727",
-      "auction_date": "2026-12-09",
-      "auction_time": "9:30 AM",
-      "auction_location": "Frederick County Courthouse, Frederick, MD",
-      "opening_bid": "",
-      "bid_deposit": "",
-      "beds": "",
-      "baths": "1.5",
-      "sqft": "1502",
-      "county": "Frederick",
-      "state": "MD",
-      "source": "AUCTIONCOM",
-      "status": "active",
-      "detail_url": "https://www.auction.com/details/17619-old-gettysburg-rd-emmitsburg-md-2265099"
-    },
-    {
       "id": "auctioncom-2217172",
       "property_address": "3533 Littlestown Pike, Westminster, MD 21158",
       "auction_date": "2026-12-09",
@@ -391,6 +374,23 @@
       "source": "AUCTIONCOM",
       "status": "active",
       "detail_url": "https://www.auction.com/details/3533-littlestown-pike-westminster-md-2217172"
+    },
+    {
+      "id": "auctioncom-2265099",
+      "property_address": "17619 Old Gettysburg Rd, Emmitsburg, MD 21727",
+      "auction_date": "2026-12-09",
+      "auction_time": "9:30 AM",
+      "auction_location": "Frederick County Courthouse, Frederick, MD",
+      "opening_bid": "",
+      "bid_deposit": "",
+      "beds": "",
+      "baths": "1.5",
+      "sqft": "1502",
+      "county": "Frederick",
+      "state": "MD",
+      "source": "AUCTIONCOM",
+      "status": "active",
+      "detail_url": "https://www.auction.com/details/17619-old-gettysburg-rd-emmitsburg-md-2265099"
     },
     {
       "id": "auctioncom-2220153",
@@ -1564,6 +1564,40 @@
       "source": "AUCTIONCOM",
       "status": "active",
       "detail_url": "https://www.auction.com/details/2921-birchtree-ln-silver-spring-md-2258492"
+    },
+    {
+      "id": "auctioncom-2254689",
+      "property_address": "4409 34Th Street, Brentwood, MD 20722",
+      "auction_date": "2026-12-29",
+      "auction_time": "11:59 AM",
+      "auction_location": "Prince George's County Courthouse, Upper Marlboro, MD",
+      "opening_bid": "$344,183",
+      "bid_deposit": "",
+      "beds": "2",
+      "baths": "2",
+      "sqft": "800",
+      "county": "Prince George's",
+      "state": "MD",
+      "source": "AUCTIONCOM",
+      "status": "active",
+      "detail_url": "https://www.auction.com/details/4409-34th-st-brentwood-md-2254689"
+    },
+    {
+      "id": "auctioncom-2256146",
+      "property_address": "4103 Stratton Road, Temple Hills, MD 20748",
+      "auction_date": "2026-12-29",
+      "auction_time": "11:30 AM",
+      "auction_location": "Prince George's County Courthouse, Upper Marlboro, MD",
+      "opening_bid": "$456,758",
+      "bid_deposit": "",
+      "beds": "4",
+      "baths": "3",
+      "sqft": "1727",
+      "county": "Prince George's",
+      "state": "MD",
+      "source": "AUCTIONCOM",
+      "status": "active",
+      "detail_url": "https://www.auction.com/details/4103-stratton-rd-temple-hills-md-2256146"
     }
   ]
 }
